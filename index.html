@@ -35,7 +35,7 @@
 
     .container {
       max-width: 860px;
-      margin: 0 auto;
+      margin: 0 auto 24px;
       background: var(--bg-card);
       border: 1px solid var(--border-color);
       border-radius: 20px;
@@ -76,6 +76,13 @@
       font-size: 0.92rem;
     }
 
+    .lang-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: var(--gold);
+      font-size: 0.92rem;
+    }
+
     section {
       margin-bottom: 24px;
     }
@@ -86,6 +93,13 @@
       margin-bottom: 10px;
       padding-right: 12px;
       border-right: 4px solid var(--gold);
+    }
+
+    [dir="ltr"] h2 {
+      padding-right: 0;
+      border-right: 0;
+      padding-left: 12px;
+      border-left: 4px solid var(--gold);
     }
 
     p {
@@ -99,19 +113,26 @@
       margin-top: 6px;
     }
 
+    [dir="ltr"] ul {
+      padding-right: 0;
+      padding-left: 22px;
+    }
+
     li {
       margin-bottom: 8px;
       color: #ede9fe;
     }
 
-    .note-box {
+    .contact-box {
       background: rgba(124, 58, 237, 0.14);
       border: 1px solid rgba(124, 58, 237, 0.45);
       border-radius: 14px;
       padding: 16px;
-      margin-top: 24px;
-      font-size: 0.95rem;
-      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    a {
+      color: var(--gold);
     }
 
     footer {
@@ -140,74 +161,162 @@
     <header class="header">
       <div class="badge">ARBAH GROUP</div>
       <h1>سياسة الخصوصية لتطبيق <span>ARBAH POS</span></h1>
-      <p class="meta">آخر تحديث: نوفمبر 2026 — متاحة للعموم لمتطلبات الشفافية و Google Play</p>
+      <p class="meta">آخر تحديث: ديسمبر 2026</p>
+      <a class="lang-link" href="#english">English version ↓</a>
     </header>
 
     <section>
       <h2>1. مقدمة</h2>
       <p>
-        تلتزم <strong>ARBAH GROUP</strong> باحترام خصوصية مستخدمي تطبيق <strong>ARBAH POS</strong> وتوضيح كيفية التعامل مع البيانات المرتبطة باستخدام التطبيق على الهاتف الذكي أو المتزامنة مع نسخة الحاسوب.
+        تلتزم <strong>ARBAH GROUP</strong> باحترام خصوصية مستخدمي تطبيق <strong>ARBAH POS</strong> (نسخة الهاتف ونسخة الحاسوب)، وتوضّح هذه الصفحة البيانات التي يجمعها التطبيق، وسبب جمعها، وكيف يمكنك طلب حذفها.
       </p>
     </section>
 
     <section>
-      <h2>2. البيانات التي يتم التعامل معها</h2>
-      <p>
-        يُستخدم التطبيق لإدخال وتنظيم البيانات التجارية والإدارية الخاصة بنشاط المستخدم، مثل:
-      </p>
+      <h2>2. البيانات التي نجمعها لتفعيل التطبيق</h2>
+      <p>عند تفعيل التطبيق أو بدء الشهر المجاني يُرسَل إلى خادم التفعيل الخاص بنا:</p>
       <ul>
-        <li>قوائم المنتجات والأسعار وفئات السلع.</li>
-        <li>كميات المخزون وقيمة المخزون الشرائية والبيعية.</li>
-        <li>سجلات المبيعات والمشتريات والفواتير والوصولات.</li>
-        <li>حسابات الزبائن والدفعات والديون والتقارير التشغيلية.</li>
+        <li><strong>رقم الهاتف</strong> الذي يكتبه المستخدم في شاشة التفعيل.</li>
+        <li><strong>معرّف الجهاز (السيريال)</strong>: رقم يولّده التطبيق لتمييز الجهاز المفعَّل.</li>
+        <li><strong>مفتاح التفعيل</strong> إن أدخله المستخدم، وتاريخ انتهاء التفعيل.</li>
+      </ul>
+      <p>
+        نستعمل هذه البيانات فقط لتفعيل التطبيق، والتحقق من صلاحية التفعيل، ومنع استعمال نفس التفعيل على أجهزة أخرى، والتواصل مع المستخدم عند طلبه للمساعدة. لا نستعملها للإعلانات ولا نبيعها لأي جهة.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. بيانات المحل</h2>
+      <p>يُدخل المستخدم في التطبيق بيانات نشاطه التجاري، مثل:</p>
+      <ul>
+        <li>المنتجات والأسعار والأصناف والمخزون.</li>
+        <li>فواتير البيع والشراء والوصولات والمصاريف.</li>
+        <li>بيانات الزبائن والموردين (الاسم، الهاتف، العنوان) والديون والدفعات.</li>
+        <li>حسابات مستخدمي التطبيق داخل المحل وصلاحياتهم.</li>
+      </ul>
+      <p>
+        تُحفظ هذه البيانات <strong>على جهاز المستخدم</strong>. ولا تُرسَل إلى خوادمنا إلا إذا فعّل المستخدم بنفسه ميزة <strong>«ربط الأجهزة ومزامنة بيانات المحل»</strong> بين الهاتف والحاسوب، وعندها تُحفظ نسخة منها على الخادم لغرض المزامنة فقط، ولا يصل إليها إلا أجهزة المحل المرتبطة بنفس الرمز السري.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. أذونات الجهاز</h2>
+      <ul>
+        <li><strong>الإنترنت:</strong> للتحقق من التفعيل والمزامنة والتحديثات.</li>
+        <li><strong>الكاميرا:</strong> لقراءة الباركود عند استعمال ميزة المسح فقط، ولا تُحفظ الصور ولا تُرسَل.</li>
+        <li><strong>البلوتوث:</strong> للاتصال بطابعات الوصولات عند اختيار المستخدم لذلك.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. كيفية استخدام البيانات والمزامنة</h2>
+      <h2>5. مشاركة البيانات ومكان حفظها</h2>
       <p>
-        تُستخدم هذه البيانات لتشغيل وظائف التطبيق الأساسية مثل البيع، الجرد، إصدار الفواتير، متابعة الديون، وعرض التقارير، وكذلك المزامنة بين الأجهزة عند تفعيل هذه الميزة. ولا يتم بيع بيانات المستخدم أو استغلالها لأغراض إعلانية خارجية.
+        لا نبيع بيانات المستخدم ولا نشاركها مع أطراف ثالثة لأغراض تجارية أو إعلانية. تُحفظ بيانات التفعيل والمزامنة على خوادم مزوّد الاستضافة <strong>Supabase</strong> الذي نستعمله لتشغيل الخدمة، وتُنقل كل البيانات بشكل مشفّر (HTTPS). قد نكشف البيانات فقط إذا ألزمنا القانون بذلك.
       </p>
     </section>
 
     <section>
-      <h2>4. أذونات الجهاز والاتصال</h2>
+      <h2>6. مدة الحفظ وحذف البيانات</h2>
       <p>
-        قد يطلب التطبيق بعض الأذونات حسب الحاجة التشغيلية للميزات التي يفعّلها المستخدم، ومنها:
+        نحتفظ ببيانات التفعيل ما دام التفعيل قائماً أو حتى يطلب المستخدم حذفها. وبيانات المزامنة تبقى حتى يلغي المستخدم الربط أو يطلب حذفها.
       </p>
+      <p><strong>لطلب حذف بياناتك من خوادمنا:</strong></p>
       <ul>
-        <li><strong>الكاميرا:</strong> لقراءة الباركود أو الرموز المرتبطة بالمنتجات عند استخدام ميزة المسح.</li>
-        <li><strong>الطباعة والاتصال:</strong> للاتصال بالطابعات المتوافقة أو إتمام المزامنة بين النسخ.</li>
+        <li>من داخل التطبيق: <strong>القائمة ← الخصوصية ← طلب حذف بياناتي</strong>، فتُفتح رسالة واتساب جاهزة.</li>
+        <li>أو راسلنا مباشرة على واتساب على الرقم المذكور أدناه، مع ذكر رقم الهاتف المستعمل في التفعيل والسيريال.</li>
+      </ul>
+      <p>
+        نحذف رقم الهاتف وبيانات التفعيل وبيانات المزامنة المرتبطة بالجهاز خلال 30 يوماً من الطلب. أما البيانات المحفوظة داخل الهاتف أو الحاسوب فيمكن للمستخدم حذفها بنفسه بإلغاء تثبيت التطبيق أو مسح بياناته.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. الأطفال</h2>
+      <p>التطبيق موجّه لأصحاب المحلات والتجار، وليس موجّهاً للأطفال دون 13 سنة، ولا نجمع بيانات الأطفال عن قصد.</p>
+    </section>
+
+    <section>
+      <h2>8. التحديثات والتواصل</h2>
+      <p>قد نحدّث هذه السياسة عند تغيّر ميزات التطبيق، وننشر النسخة المحدثة في هذه الصفحة مع تاريخ التحديث.</p>
+      <div class="contact-box">
+        لأي سؤال عن الخصوصية أو لطلب حذف البيانات:<br />
+        <strong>ARBAH GROUP</strong> — واتساب: <a href="https://wa.me/213542054655" dir="ltr">0542054655</a><br />
+        الموقع: <a href="https://arbah-group.com/">arbah-group.com</a>
+      </div>
+    </section>
+  </main>
+
+  <main class="container" dir="ltr" lang="en" id="english">
+    <header class="header">
+      <div class="badge">ARBAH GROUP</div>
+      <h1>Privacy Policy for <span>ARBAH POS</span></h1>
+      <p class="meta">Last updated: December 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p><strong>ARBAH GROUP</strong> respects the privacy of <strong>ARBAH POS</strong> users (mobile and desktop). This page explains what data the app collects, why, and how you can request its deletion.</p>
+    </section>
+
+    <section>
+      <h2>2. Data collected for activation</h2>
+      <p>When the app is activated or the free month starts, the following is sent to our activation server:</p>
+      <ul>
+        <li><strong>Phone number</strong> entered by the user on the activation screen.</li>
+        <li><strong>Device identifier (serial)</strong> generated by the app to identify the activated device.</li>
+        <li><strong>Activation key</strong> if the user enters one, and the activation expiry date.</li>
+      </ul>
+      <p>This data is used only to activate the app, verify the activation, prevent the same activation from being used on other devices, and contact the user when they ask for help. It is not used for advertising and is never sold.</p>
+    </section>
+
+    <section>
+      <h2>3. Shop data</h2>
+      <p>Users enter their business data in the app: products, prices, stock, sales and purchase invoices, expenses, customers and suppliers (name, phone, address), debts and payments, and in-app user accounts.</p>
+      <p>This data is stored <strong>on the user's device</strong>. It is sent to our servers only if the user enables <strong>"Device pairing and shop data sync"</strong> between phone and computer; a copy is then stored on the server for synchronization only and is accessible only to the shop's devices linked with the same secret code.</p>
+    </section>
+
+    <section>
+      <h2>4. Device permissions</h2>
+      <ul>
+        <li><strong>Internet:</strong> activation checks, sync and updates.</li>
+        <li><strong>Camera:</strong> barcode scanning only; images are neither stored nor sent.</li>
+        <li><strong>Bluetooth:</strong> connecting to receipt printers when the user chooses to.</li>
       </ul>
     </section>
 
     <section>
-      <h2>5. تخزين البيانات وحمايتها</h2>
-      <p>
-        نحرص على حماية البيانات وفق آليات التخزين أو المزامنة المعتمدة للنظام، ويظل المستخدم مسؤولاً عن تأمين أجهزته وحساباته ونسخه الاحتياطية. يمكن للمستخدم تعديل بياناته أو حذفها من خلال أدوات التطبيق أو عبر التواصل معنا.
-      </p>
+      <h2>5. Data sharing and storage</h2>
+      <p>We do not sell user data or share it with third parties for commercial or advertising purposes. Activation and sync data are stored with our hosting provider <strong>Supabase</strong>, and all data is transmitted encrypted (HTTPS). Data may be disclosed only when required by law.</p>
     </section>
 
     <section>
-      <h2>6. مشاركة البيانات</h2>
-      <p>
-        لا نقوم بمشاركة بيانات المستخدم مع أطراف ثالثة إلا بالقدر الضروري لتشغيل البنية التقنية المرتبطة بالخدمة أو عند وجود التزام قانوني يقتضي ذلك.
-      </p>
+      <h2>6. Retention and data deletion</h2>
+      <p>Activation data is kept while the activation is valid or until the user requests deletion. Sync data is kept until the user unlinks the devices or requests deletion.</p>
+      <p><strong>To request deletion of your data from our servers:</strong></p>
+      <ul>
+        <li>In the app: <strong>Menu → Privacy → Request deletion of my data</strong> (opens a ready WhatsApp message).</li>
+        <li>Or contact us on WhatsApp at the number below, including the phone number used for activation and the serial.</li>
+      </ul>
+      <p>We delete the phone number, activation data and sync data linked to the device within 30 days of the request. Data stored on the phone or computer can be deleted by the user by uninstalling the app or clearing its data.</p>
     </section>
 
     <section>
-      <h2>7. التحديثات والتواصل</h2>
-      <p>
-        قد يتم تحديث سياسة الخصوصية من وقت لآخر لتعكس أي تطورات في التطبيق أو المتطلبات التنظيمية، وسيتم نشر النسخة المحدثة في هذه الصفحة. لأي استفسارات تتعلق بالخصوصية، يرجى التواصل مع <strong>ARBAH GROUP</strong> عبر قنوات التواصل الرسمية.
-      </p>
+      <h2>7. Children</h2>
+      <p>The app is intended for shop owners and merchants, not for children under 13, and we do not knowingly collect children's data.</p>
     </section>
 
-    <div class="note-box">
-      ملاحظة للمطوّر: راجع البنود الخاصة بالمزامنة والأذونات قبل النشر النهائي لتطابق بدقة الميزات المفعّلة في نسختك الحالية من <strong>ARBAH POS</strong>.
-    </div>
+    <section>
+      <h2>8. Updates and contact</h2>
+      <p>We may update this policy when app features change and will publish the updated version on this page with its date.</p>
+      <div class="contact-box">
+        For privacy questions or data deletion requests:<br />
+        <strong>ARBAH GROUP</strong> — WhatsApp: <a href="https://wa.me/213542054655">+213 542 054 655</a><br />
+        Website: <a href="https://arbah-group.com/">arbah-group.com</a>
+      </div>
+    </section>
 
     <footer>
-      جميع الحقوق محفوظة © <strong>ARBAH GROUP</strong> — تطبيق <strong>ARBAH POS</strong>
+      © ARBAH GROUP — ARBAH POS
     </footer>
   </main>
 </body>
